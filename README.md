@@ -7,7 +7,7 @@
 
 <div align="center">
   <a href="https://drive.google.com/file/d/15ul0CEsV5aGM2Lun1mCUgcpVkanMPhks/view?usp=drive_link" target="_blank">
-    <img src="poster.jpg" width="100%" alt="Watch the Teaser" style="border-radius: 12px; box-shadow: 0px 10px 30px rgba(0,0,0,0.6);">
+    <img src="poster.png" width="100%" alt="Watch the Teaser" style="border-radius: 12px; box-shadow: 0px 10px 30px rgba(0,0,0,0.6);">
     <br>
     <em>Click the image above to watch the full cinematic experience in 1080p</em>
   </a>
